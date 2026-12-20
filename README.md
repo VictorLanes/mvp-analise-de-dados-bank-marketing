@@ -27,7 +27,7 @@ A análise é observacional: identifica associações, sem provar causalidade. A
 
 ## Como executar
 
-1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/19BNryxnaSxWeqXsHKrnCkHaBbHimELdk?usp=sharing
+1. Abra o notebook no Google Colab: https://drive.google.com/file/d/15MmSF9mY9M_PuDJLFwgp709sVbxlQFcC/view?usp=sharing
 2. Use **Ambiente de execução → Reiniciar e executar tudo** para rodar o notebook do início ao fim.
 3. A base é baixada automaticamente na seção 3; nenhum arquivo local é necessário.
 
